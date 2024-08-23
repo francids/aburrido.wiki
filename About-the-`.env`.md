@@ -1,0 +1,1 @@
+The `.env` file is just for demonstration. There is nothing important in it. Idk why I have to say this.
